@@ -91,7 +91,7 @@ size. A later release can change a past day's value if the shop corrected its sa
 | `hotel` | Hôtel | Hotel |
 | `tobacco_press` | Tabac-presse | Tobacco & press |
 | `pet_shop` | Animalerie | Pet shop |
-| `other` | Le rappel n’a pas pu être enregistré ({{code}}). | The reminder could not be saved ({{code}}). |
+| `other` | Autre | Other |
 
 The labels in each record are the ones in force when the release was built.
 

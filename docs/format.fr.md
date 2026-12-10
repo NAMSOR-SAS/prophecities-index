@@ -93,7 +93,7 @@ commerce a corrigé ses ventes.
 | `hotel` | Hôtel | Hotel |
 | `tobacco_press` | Tabac-presse | Tobacco & press |
 | `pet_shop` | Animalerie | Pet shop |
-| `other` | Le rappel n’a pas pu être enregistré ({{code}}). | The reminder could not be saved ({{code}}). |
+| `other` | Autre | Other |
 
 Les libellés de chaque ligne sont ceux en vigueur à la construction de la publication.
 
